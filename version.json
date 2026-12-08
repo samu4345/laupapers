@@ -1,25 +1,25 @@
 {
- "tag_name": "v1.3.7",
- "body": "Novedades de LauPapers 1.3.7:\n\n• ¡Fondos animados! Ahora puedes poner GIF y vídeos como fondo de pantalla, en Inicio, en la pantalla de bloqueo o en las dos.\n• Pon tus propios GIF y vídeos: súbelos desde tu galería, con sonido o sin él, y guárdalos en Biblioteca › Animados para cambiar cuando quieras. No salen de tu teléfono.\n• Nueva categoría GIF, que se combina con los demás estilos (por ejemplo, un GIF romántico o de verano).\n• Primeros fondos animados en el catálogo: \"Mirada roja\" (con sonido) y \"Lluvia de corazones\".\n• En la app los animados se ven en versión ligera, pero al ponerlos de fondo se usa la calidad original.\n• Favoritos separados en Imágenes y GIF, con buscador cuando tienes muchos.\n",
+ "tag_name": "v1.3.8",
+ "body": "Novedades de LauPapers 1.3.8:\n\n• Los fondos animados con música ahora suenan en la vista previa: así sabes cómo se oyen antes de ponerlos.\n• El interruptor \"Con sonido\" controla a la vez la vista previa y el fondo que pones.\n• Con tus propios vídeos pasa lo mismo: si tienen sonido, lo oyes al elegirlos.\n• La vista previa de Android al poner el fondo también suena si eliges \"Con sonido\".\n• El sonido se para solo cuando abres otra pantalla o sales de la app.\n",
  "assets": [
   {
-   "name": "LauPapers-1.3.7.apk",
-   "browser_download_url": "https://github.com/samu4345/laupapers/releases/download/v1.3.7/LauPapers-1.3.7.apk",
+   "name": "LauPapers-1.3.8.apk",
+   "browser_download_url": "https://github.com/samu4345/laupapers/releases/download/v1.3.8/LauPapers-1.3.8.apk",
    "size": 74724261
   },
   {
-   "name": "LauPapers-1.3.7.arm64-v8a.apk",
-   "browser_download_url": "https://github.com/samu4345/laupapers/releases/download/v1.3.7/LauPapers-1.3.7.arm64-v8a.apk",
+   "name": "LauPapers-1.3.8.arm64-v8a.apk",
+   "browser_download_url": "https://github.com/samu4345/laupapers/releases/download/v1.3.8/LauPapers-1.3.8.arm64-v8a.apk",
    "size": 33429351
   },
   {
-   "name": "LauPapers-1.3.7.armeabi-v7a.apk",
-   "browser_download_url": "https://github.com/samu4345/laupapers/releases/download/v1.3.7/LauPapers-1.3.7.armeabi-v7a.apk",
+   "name": "LauPapers-1.3.8.armeabi-v7a.apk",
+   "browser_download_url": "https://github.com/samu4345/laupapers/releases/download/v1.3.8/LauPapers-1.3.8.armeabi-v7a.apk",
    "size": 31737443
   },
   {
-   "name": "LauPapers-1.3.7.x86_64.apk",
-   "browser_download_url": "https://github.com/samu4345/laupapers/releases/download/v1.3.7/LauPapers-1.3.7.x86_64.apk",
+   "name": "LauPapers-1.3.8.x86_64.apk",
+   "browser_download_url": "https://github.com/samu4345/laupapers/releases/download/v1.3.8/LauPapers-1.3.8.x86_64.apk",
    "size": 34861371
   }
  ]
